@@ -1,44 +1,70 @@
+<div align="center">
+
+<a href="https://hellofuturetechnology.com/"><img src="https://avatars.githubusercontent.com/u/246056496?v=4" width="96" height="96" alt="Hello Future Technologies logo" /></a>
+
 # Hello Future Technologies (Private) Limited
 
-**IT services, digital marketing, design, and automation**
+**Technology services · Digital strategy · Creative solutions**
 
-Hello Future Technologies helps businesses and organizations build websites and e-commerce stores, reach customers through digital marketing, and automate recurring work. Founded in 2024, the company is headquartered in Lahore, Pakistan, with a presence in Ukraine and Türkiye.
+[Website](https://hellofuturetechnology.com/) &nbsp; · &nbsp; [LinkedIn](https://pk.linkedin.com/company/hello-future-technologies-pvt-ltd) &nbsp; · &nbsp; [Careers](https://career.hellofuturetechnology.com/) &nbsp; · &nbsp; [Contact](mailto:info@hellofuturetechnology.com)
 
-[Official website](https://hellofuturetechnology.com/) · [LinkedIn](https://pk.linkedin.com/company/hello-future-technologies-pvt-ltd) · [Careers and internships](https://career.hellofuturetechnology.com/)
+</div>
 
-## Services
+![Hello Future Technologies — technology, digital strategy and creative services](https://raw.githubusercontent.com/hellofuturetechnologies/.github/main/profile/assets/corporate-banner.svg)
 
-| Area | What we do |
-| --- | --- |
-| Web development and e-commerce | Business websites, custom portals, WordPress development, and online storefronts |
-| Software and business applications | Mobile and cross-platform apps, CRM and ERP solutions, and learning management systems with course builders, student dashboards, and certificates |
-| Digital marketing | Campaign strategy, social media management, paid advertising, content marketing, and email marketing |
-| Search marketing | Search engine optimization (SEO), search engine marketing (SEM), and pay-per-click (PPC) campaigns |
-| UI/UX and graphic design | Website and app design, wireframes, prototypes, brand identity, social media graphics, and packaging and label design |
-| Video and motion | Corporate videos, social media reels and shorts, motion graphics, and animation |
-| AI and automation | AI-assisted marketing and workflow automation |
-| Business registration and tax support | Company registration and tax compliance support in Pakistan |
+## Company overview
 
-## Careers and internships
+Hello Future Technologies helps businesses and organisations develop their digital presence, build business applications, and improve everyday workflows. Our work brings together technology, marketing, design, and professional support.
 
-Our careers portal shares opportunities for students, graduates, and early-career professionals. We focus on practical skills, professional development, and collaboration across teams and regions. [Visit the careers portal](https://career.hellofuturetechnology.com/about)
+Founded in **2024** and headquartered in **Lahore, Pakistan**, HFT has a presence in **Ukraine and Türkiye**. This GitHub organisation is home to our public software projects, practical tools, and supporting documentation.
 
-## Commitments and registrations
+## Our capabilities
 
-- **Women’s Empowerment Principles.** Hello Future Technologies is a signatory and supports equal access to professional development, leadership, and opportunities in technology. [View the WEPs company profile](https://www.weps.org/company/hello-future-technologies-private-limited)
-- **United Nations Global Marketplace.** The company lists supplier ID **1143489**. [View company information](https://career.hellofuturetechnology.com/about)
+| Practice | Services |
+| :--- | :--- |
+| **Web & e-commerce** | Business websites, WordPress development, online storefronts, and custom portals |
+| **Software & business systems** | Mobile and cross-platform applications, CRM and ERP solutions, and learning management systems |
+| **Digital marketing & search** | Campaign strategy, social media, content and email marketing, SEO, SEM, and paid advertising |
+| **Brand & product design** | UI/UX, wireframes, prototypes, brand identity, graphics, and packaging design |
+| **Video & motion** | Corporate videos, social media content, motion graphics, and animation |
+| **AI & workflow automation** | AI-assisted marketing and automation of recurring business processes |
+| **Business support** | Company registration and tax compliance support in Pakistan |
 
-## Contact
+[**Explore our services →**](https://hellofuturetechnology.com/)
 
-For project inquiries, partnerships, and general questions, email **info@hellofuturetechnology.com** or call **+92 306 0007705**. [Contact information](https://career.hellofuturetechnology.com/contact)
+## Public tools
 
+Practical browser-based utilities for marketers, researchers, and business teams.
 
-## Free tools
+| Tool | Purpose | Links |
+| :--- | :--- | :--- |
+| **Campaign Link Builder** | Create tagged campaign URLs for multiple channels and export a CSV | [Open tool](https://hellofuturetechnologies.github.io/campaign-link-builder/) · [Repository](https://github.com/hellofuturetechnologies/campaign-link-builder) |
+| **Marketing Metrics Calculator** | Calculate CTR, CPC, CPM, CPL, CPA, conversion rate, and ROAS | [Open tool](https://hellofuturetechnologies.github.io/marketing-metrics-calculator/) · [Repository](https://github.com/hellofuturetechnologies/marketing-metrics-calculator) |
+| **CSV Quick Check** | Review record counts, blank cells, and exact duplicate rows | [Open tool](https://hellofuturetechnologies.github.io/csv-quick-check/) · [Repository](https://github.com/hellofuturetechnologies/csv-quick-check) |
+| **Social Media Image Resizer** | Crop, resize, and download images in your browser | [Open tool](https://hellofuturetechnologies.github.io/social-media-image-resizer/) · [Repository](https://github.com/hellofuturetechnologies/social-media-image-resizer) |
 
-- **Campaign Link Builder.** Generate UTM links for multiple marketing channels and export a CSV. [Use the tool](https://hellofuturetechnologies.github.io/campaign-link-builder/) · [View source](https://github.com/hellofuturetechnologies/campaign-link-builder)
+For setup instructions, licensing, and project-specific support, refer to each repository.
 
-- **CSV Quick Check.** Count records, find blank cells, and flag exact duplicate rows locally in your browser. [Use the tool](https://hellofuturetechnologies.github.io/csv-quick-check/) · [View source](https://github.com/hellofuturetechnologies/csv-quick-check)
+## Careers & professional development
 
-- **Social Media Image Resizer.** Crop, resize, and download images locally in your browser. [Use the tool](https://hellofuturetechnologies.github.io/social-media-image-resizer/) · [View source](https://github.com/hellofuturetechnologies/social-media-image-resizer)
+Our careers portal shares opportunities for students, graduates, and early-career professionals, with a focus on practical skills, professional development, and collaboration.
 
-- **Marketing Metrics Calculator.** Calculate CTR, CPC, CPM, CPL, CPA, conversion rate, and ROAS locally. [Use the tool](https://hellofuturetechnologies.github.io/marketing-metrics-calculator/) · [View source](https://github.com/hellofuturetechnologies/marketing-metrics-calculator)
+[**Explore careers and internships →**](https://career.hellofuturetechnology.com/)
+
+## Commitments & company information
+
+- **Women’s Empowerment Principles:** HFT is a signatory supporting equal access to professional development, leadership, and opportunities in technology. [WEPs company profile](https://www.weps.org/company/hello-future-technologies-private-limited)
+- **United Nations Global Marketplace:** Supplier ID **1143489**. [Company information](https://career.hellofuturetechnology.com/about)
+
+## Work with us
+
+For project inquiries, partnerships, and general questions:
+
+**Email:** [info@hellofuturetechnology.com](mailto:info@hellofuturetechnology.com)  
+**Telephone:** [+92 306 0007705](tel:+923060007705)
+
+[**Visit our website**](https://hellofuturetechnology.com/) · [**Contact information**](https://career.hellofuturetechnology.com/contact)
+
+---
+
+<sub>Hello Future Technologies (Private) Limited · Lahore, Pakistan</sub>
