@@ -103,13 +103,31 @@ Our careers portal shares opportunities for students, graduates, and early-caree
 
 ## Work with us
 
-For project inquiries, partnerships, and general questions:
+<div align="center">
 
-**Email:** [info@hellofuturetechnology.com](mailto:info@hellofuturetechnology.com)  
-**Telephone:** [+92 306 0007705](tel:+923060007705)
+### Your next idea starts with a conversation.
 
-[**Visit our website**](https://hellofuturetechnology.com/) · [**Contact information**](https://career.hellofuturetechnology.com/contact)
+Tell us about your project, business challenge, or partnership opportunity.
 
----
+<a href="mailto:info@hellofuturetechnology.com?subject=Project%20Inquiry"><img src="https://img.shields.io/badge/Discuss_your_next_project-2563EB?style=for-the-badge&amp;logo=maildotru&amp;logoColor=white" alt="Discuss your next project — email HFT" /></a>
 
-<sub>Hello Future Technologies (Private) Limited · Lahore, Pakistan</sub>
+</div>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://hellofuturetechnology.com/"><img src="https://avatars.githubusercontent.com/u/246056496?v=4" width="64" height="64" alt="Hello Future Technologies logo" /></a>
+<p><strong>Hello Future Technologies<br />(Private) Limited</strong></p>
+<p>Transforming Ideas into Reality.</p>
+<p>Technology services · Digital strategy · Creative solutions</p>
+</td>
+<td width="50%" valign="top">
+<h3>Connect with HFT</h3>
+<p><strong>Business inquiries</strong><br /><a href="mailto:info@hellofuturetechnology.com">info@hellofuturetechnology.com</a><br />+92 306 0007705</p>
+<p><strong>Explore</strong><br /><a href="https://hellofuturetechnology.com/">Official website</a> · <a href="https://www.linkedin.com/company/hello-future-technologies-pvt-ltd/">LinkedIn</a><br /><a href="https://career.hellofuturetechnology.com/">Careers &amp; internships</a><br /><a href="https://hellofuturetechnology.com/women-empowerment">Women’s Empowerment Initiative</a></p>
+<p>Lahore, Pakistan</p>
+</td>
+</tr>
+</table>
+
+<p align="center"><sub>© 2026 Hello Future Technologies (Private) Limited. All rights reserved.<br />Public projects are governed by their respective repository licences.</sub></p>
