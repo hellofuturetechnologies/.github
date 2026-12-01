@@ -45,6 +45,20 @@ Practical browser-based utilities for marketers, researchers, and business teams
 
 For setup instructions, licensing, and project-specific support, refer to each repository.
 
+## Women’s Empowerment Initiative
+
+Supporting women’s participation in technology and entrepreneurship through practical digital support and professional development. The initiative welcomes applications from women founders, entrepreneurs, students, and professionals worldwide, with remote delivery.
+
+| Support pillar | Focus |
+| :--- | :--- |
+| **Digital services** | Website and e-commerce development, digital marketing, SEO, social media, and brand identity for women-led businesses |
+| **Business consultancy** | Digitalisation, brand positioning, online business development, and digital growth planning |
+| **IT & digital skills training** | Digital marketing, website development, graphic design, AI tools, e-commerce, and content creation |
+
+Support is provided free of charge to accepted participants, subject to application approval, available resources, and an agreed scope. Selected women-led startups may receive digital and marketing services for **up to six months**; the duration is agreed during onboarding.
+
+[**Explore the initiative and apply →**](https://hellofuturetechnology.com/women-empowerment)
+
 ## Careers & professional development
 
 Our careers portal shares opportunities for students, graduates, and early-career professionals, with a focus on practical skills, professional development, and collaboration.
