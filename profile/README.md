@@ -12,7 +12,9 @@
 
 ![Hello Future Technologies — technology, digital strategy and creative services](https://raw.githubusercontent.com/hellofuturetechnologies/.github/main/profile/assets/corporate-banner.svg)
 
-## Company overview
+<p align="center"><a href="#our-capabilities">Capabilities</a> &nbsp; / &nbsp; <a href="#womens-empowerment-initiative">Women’s Empowerment</a> &nbsp; / &nbsp; <a href="#tools-from-hft">Public tools</a> &nbsp; / &nbsp; <a href="#work-with-us">Work with us</a></p>
+
+## Ideas into practical digital solutions
 
 Hello Future Technologies helps businesses and organisations develop their digital presence, build business applications, and improve everyday workflows. Our work brings together technology, marketing, design, and professional support.
 
@@ -21,6 +23,9 @@ Founded in **2024** and headquartered in **Lahore, Pakistan**, HFT has a presenc
 ## Our capabilities
 
 ![HFT capabilities: build digital platforms, grow digital presence, and create brand experiences](https://raw.githubusercontent.com/hellofuturetechnologies/.github/main/profile/assets/capabilities.svg)
+
+<details>
+<summary><strong>Explore our full service capabilities</strong></summary>
 
 | Practice | Services |
 | :--- | :--- |
@@ -32,20 +37,9 @@ Founded in **2024** and headquartered in **Lahore, Pakistan**, HFT has a presenc
 | **AI & workflow automation** | AI-assisted marketing and automation of recurring business processes |
 | **Business support** | Company registration and tax compliance support in Pakistan |
 
+</details>
+
 [**Explore our services →**](https://hellofuturetechnology.com/)
-
-## Public tools
-
-Practical browser-based utilities for marketers, researchers, and business teams.
-
-| Tool | Purpose | Links |
-| :--- | :--- | :--- |
-| **Campaign Link Builder** | Create tagged campaign URLs for multiple channels and export a CSV | [Open tool](https://hellofuturetechnologies.github.io/campaign-link-builder/) · [Repository](https://github.com/hellofuturetechnologies/campaign-link-builder) |
-| **Marketing Metrics Calculator** | Calculate CTR, CPC, CPM, CPL, CPA, conversion rate, and ROAS | [Open tool](https://hellofuturetechnologies.github.io/marketing-metrics-calculator/) · [Repository](https://github.com/hellofuturetechnologies/marketing-metrics-calculator) |
-| **CSV Quick Check** | Review record counts, blank cells, and exact duplicate rows | [Open tool](https://hellofuturetechnologies.github.io/csv-quick-check/) · [Repository](https://github.com/hellofuturetechnologies/csv-quick-check) |
-| **Social Media Image Resizer** | Crop, resize, and download images in your browser | [Open tool](https://hellofuturetechnologies.github.io/social-media-image-resizer/) · [Repository](https://github.com/hellofuturetechnologies/social-media-image-resizer) |
-
-For setup instructions, licensing, and project-specific support, refer to each repository.
 
 ## Women’s Empowerment Initiative
 
@@ -62,6 +56,39 @@ Supporting women’s participation in technology and entrepreneurship through pr
 Support is provided free of charge to accepted participants, subject to application approval, available resources, and an agreed scope. Selected women-led startups may receive digital and marketing services for **up to six months**; the duration is agreed during onboarding.
 
 [**Explore the initiative and apply →**](https://hellofuturetechnology.com/women-empowerment)
+
+## Tools from HFT
+
+Practical utilities for marketing, research, and everyday business work.
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3>01 / Campaign Link Builder</h3>
+<p>Keep campaign tracking organised. Generate tagged URLs for multiple channels and export a CSV.</p>
+<p><a href="https://hellofuturetechnologies.github.io/campaign-link-builder/"><strong>Launch tool →</strong></a> · <a href="https://github.com/hellofuturetechnologies/campaign-link-builder">Source</a></p>
+</td>
+<td width="50%" valign="top">
+<h3>02 / Marketing Metrics</h3>
+<p>Understand campaign performance. Calculate CTR, CPC, CPM, CPL, CPA, conversion rate, and ROAS.</p>
+<p><a href="https://hellofuturetechnologies.github.io/marketing-metrics-calculator/"><strong>Launch tool →</strong></a> · <a href="https://github.com/hellofuturetechnologies/marketing-metrics-calculator">Source</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>03 / CSV Quick Check</h3>
+<p>Review data before the next step. Check record counts, blank cells, and exact duplicate rows.</p>
+<p><a href="https://hellofuturetechnologies.github.io/csv-quick-check/"><strong>Launch tool →</strong></a> · <a href="https://github.com/hellofuturetechnologies/csv-quick-check">Source</a></p>
+</td>
+<td width="50%" valign="top">
+<h3>04 / Social Image Resizer</h3>
+<p>Prepare images for your channels. Crop, resize, and download images in your browser.</p>
+<p><a href="https://hellofuturetechnologies.github.io/social-media-image-resizer/"><strong>Launch tool →</strong></a> · <a href="https://github.com/hellofuturetechnologies/social-media-image-resizer">Source</a></p>
+</td>
+</tr>
+</table>
+
+Refer to each repository for instructions, licensing, and support.
 
 ## Careers & professional development
 
