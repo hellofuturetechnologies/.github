@@ -4,21 +4,17 @@
 
 # Hello Future Technologies (Private) Limited
 
-**Technology services · Digital strategy · Creative solutions**
-
-[Website](https://hellofuturetechnology.com/) &nbsp; · &nbsp; [LinkedIn](https://pk.linkedin.com/company/hello-future-technologies-pvt-ltd) &nbsp; · &nbsp; [Careers](https://career.hellofuturetechnology.com/) &nbsp; · &nbsp; [Contact](mailto:info@hellofuturetechnology.com)
-
 </div>
 
 ![Hello Future Technologies — technology, digital strategy and creative services](https://raw.githubusercontent.com/hellofuturetechnologies/.github/main/profile/assets/corporate-banner.svg)
 
 <p align="center"><a href="#our-capabilities">Capabilities</a> &nbsp; / &nbsp; <a href="#womens-empowerment-initiative">Women’s Empowerment</a> &nbsp; / &nbsp; <a href="#tools-from-hft">Public tools</a> &nbsp; / &nbsp; <a href="#work-with-us">Work with us</a></p>
 
-## Ideas into practical digital solutions
+## About HFT
 
-Hello Future Technologies helps businesses and organisations develop their digital presence, build business applications, and improve everyday workflows. Our work brings together technology, marketing, design, and professional support.
+We help businesses and organisations build digital platforms, reach customers, and improve everyday workflows. This organisation shares HFT’s public tools and project documentation.
 
-Founded in **2024** and headquartered in **Lahore, Pakistan**, HFT has a presence in **Ukraine and Türkiye**. This GitHub organisation is home to our public software projects, practical tools, and supporting documentation.
+Founded in **2024** and headquartered in **Lahore, Pakistan**, HFT has a presence in **Ukraine and Türkiye**.
 
 ## Our capabilities
 
@@ -39,19 +35,11 @@ Founded in **2024** and headquartered in **Lahore, Pakistan**, HFT has a presenc
 
 </details>
 
-[**Explore our services →**](https://hellofuturetechnology.com/)
-
 ## Women’s Empowerment Initiative
 
 [![Women’s Empowerment Initiative: digital services, business consultancy, and IT skills training](https://raw.githubusercontent.com/hellofuturetechnologies/.github/main/profile/assets/women-empowerment.svg)](https://hellofuturetechnology.com/women-empowerment)
 
-Supporting women’s participation in technology and entrepreneurship through practical digital support and professional development. The initiative welcomes applications from women founders, entrepreneurs, students, and professionals worldwide, with remote delivery.
-
-| Support pillar | Focus |
-| :--- | :--- |
-| **Digital services** | Website and e-commerce development, digital marketing, SEO, social media, and brand identity for women-led businesses |
-| **Business consultancy** | Digitalisation, brand positioning, online business development, and digital growth planning |
-| **IT & digital skills training** | Digital marketing, website development, graphic design, AI tools, e-commerce, and content creation |
+Women founders, entrepreneurs, students, and professionals worldwide can apply for remote digital services, business consultancy, and practical IT training.
 
 Support is provided free of charge to accepted participants, subject to application approval, available resources, and an agreed scope. Selected women-led startups may receive digital and marketing services for **up to six months**; the duration is agreed during onboarding.
 
@@ -59,30 +47,28 @@ Support is provided free of charge to accepted participants, subject to applicat
 
 ## Tools from HFT
 
-Practical utilities for marketing, research, and everyday business work.
-
 <table>
 <tr>
 <td width="50%" valign="top">
 <h3>01 / Campaign Link Builder</h3>
-<p>Keep campaign tracking organised. Generate tagged URLs for multiple channels and export a CSV.</p>
+<p>Generate tagged campaign URLs for multiple channels and export a CSV.</p>
 <p><a href="https://hellofuturetechnologies.github.io/campaign-link-builder/"><strong>Launch tool →</strong></a> · <a href="https://github.com/hellofuturetechnologies/campaign-link-builder">Source</a></p>
 </td>
 <td width="50%" valign="top">
 <h3>02 / Marketing Metrics</h3>
-<p>Understand campaign performance. Calculate CTR, CPC, CPM, CPL, CPA, conversion rate, and ROAS.</p>
+<p>Calculate CTR, CPC, CPM, CPL, CPA, conversion rate, and ROAS.</p>
 <p><a href="https://hellofuturetechnologies.github.io/marketing-metrics-calculator/"><strong>Launch tool →</strong></a> · <a href="https://github.com/hellofuturetechnologies/marketing-metrics-calculator">Source</a></p>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <h3>03 / CSV Quick Check</h3>
-<p>Review data before the next step. Check record counts, blank cells, and exact duplicate rows.</p>
+<p>Check record counts, blank cells, and exact duplicate rows.</p>
 <p><a href="https://hellofuturetechnologies.github.io/csv-quick-check/"><strong>Launch tool →</strong></a> · <a href="https://github.com/hellofuturetechnologies/csv-quick-check">Source</a></p>
 </td>
 <td width="50%" valign="top">
 <h3>04 / Social Image Resizer</h3>
-<p>Prepare images for your channels. Crop, resize, and download images in your browser.</p>
+<p>Crop, resize, and download images in your browser.</p>
 <p><a href="https://hellofuturetechnologies.github.io/social-media-image-resizer/"><strong>Launch tool →</strong></a> · <a href="https://github.com/hellofuturetechnologies/social-media-image-resizer">Source</a></p>
 </td>
 </tr>
@@ -105,21 +91,9 @@ Our careers portal shares opportunities for students, graduates, and early-caree
 
 [![Discuss your next project with Hello Future Technologies](https://raw.githubusercontent.com/hellofuturetechnologies/.github/main/profile/assets/footer.svg)](mailto:info@hellofuturetechnology.com?subject=Project%20Inquiry)
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<a href="https://hellofuturetechnology.com/"><img src="https://avatars.githubusercontent.com/u/246056496?v=4" width="64" height="64" alt="Hello Future Technologies logo" /></a>
-<p><strong>Hello Future Technologies<br />(Private) Limited</strong></p>
-<p>Transforming Ideas into Reality.</p>
-<p>Technology services · Digital strategy · Creative solutions</p>
-</td>
-<td width="50%" valign="top">
-<h3>Connect with HFT</h3>
-<p><strong>Business inquiries</strong><br /><a href="mailto:info@hellofuturetechnology.com">info@hellofuturetechnology.com</a><br />+92 306 0007705</p>
-<p><strong>Explore</strong><br /><a href="https://hellofuturetechnology.com/">Official website</a> · <a href="https://www.linkedin.com/company/hello-future-technologies-pvt-ltd/">LinkedIn</a><br /><a href="https://career.hellofuturetechnology.com/">Careers &amp; internships</a><br /><a href="https://hellofuturetechnology.com/women-empowerment">Women’s Empowerment Initiative</a></p>
-<p>Lahore, Pakistan</p>
-</td>
-</tr>
-</table>
+<p align="center"><strong>Project inquiries &amp; partnerships</strong><br />
+<a href="mailto:info@hellofuturetechnology.com">info@hellofuturetechnology.com</a> · +92 306 0007705</p>
 
-<p align="center"><sub>© 2026 Hello Future Technologies (Private) Limited. All rights reserved.<br />Public projects are governed by their respective repository licences.</sub></p>
+<p align="center"><a href="https://hellofuturetechnology.com/">Official website</a> · <a href="https://www.linkedin.com/company/hello-future-technologies-pvt-ltd/">LinkedIn</a></p>
+
+<p align="center"><sub>© 2026 Hello Future Technologies (Private) Limited.<br />Public projects are governed by their respective repository licences.</sub></p>
