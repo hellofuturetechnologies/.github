@@ -103,15 +103,7 @@ Our careers portal shares opportunities for students, graduates, and early-caree
 
 ## Work with us
 
-<div align="center">
-
-### Your next idea starts with a conversation.
-
-Tell us about your project, business challenge, or partnership opportunity.
-
-<a href="mailto:info@hellofuturetechnology.com?subject=Project%20Inquiry"><img src="https://img.shields.io/badge/Discuss_your_next_project-2563EB?style=for-the-badge&amp;logo=maildotru&amp;logoColor=white" alt="Discuss your next project — email HFT" /></a>
-
-</div>
+[![Discuss your next project with Hello Future Technologies](https://raw.githubusercontent.com/hellofuturetechnologies/.github/main/profile/assets/footer.svg)](mailto:info@hellofuturetechnology.com?subject=Project%20Inquiry)
 
 <table>
 <tr>
