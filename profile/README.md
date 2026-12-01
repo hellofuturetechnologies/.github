@@ -20,6 +20,8 @@ Founded in **2024** and headquartered in **Lahore, Pakistan**, HFT has a presenc
 
 ## Our capabilities
 
+![HFT capabilities: build digital platforms, grow digital presence, and create brand experiences](https://raw.githubusercontent.com/hellofuturetechnologies/.github/main/profile/assets/capabilities.svg)
+
 | Practice | Services |
 | :--- | :--- |
 | **Web & e-commerce** | Business websites, WordPress development, online storefronts, and custom portals |
@@ -46,6 +48,8 @@ Practical browser-based utilities for marketers, researchers, and business teams
 For setup instructions, licensing, and project-specific support, refer to each repository.
 
 ## Women’s Empowerment Initiative
+
+[![Women’s Empowerment Initiative: digital services, business consultancy, and IT skills training](https://raw.githubusercontent.com/hellofuturetechnologies/.github/main/profile/assets/women-empowerment.svg)](https://hellofuturetechnology.com/women-empowerment)
 
 Supporting women’s participation in technology and entrepreneurship through practical digital support and professional development. The initiative welcomes applications from women founders, entrepreneurs, students, and professionals worldwide, with remote delivery.
 
